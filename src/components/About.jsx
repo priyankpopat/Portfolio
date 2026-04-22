@@ -10,7 +10,7 @@ const stats = [
 ];
 
 const traits = [
-  { icon: '🎓', title: 'Msc.it', desc: 'CHARUSAT University · 6th Sem' },
+  { icon: '🎓', title: 'Msc.it', desc: 'CHARUSAT University · 2nd Sem' },
   { icon: '💻', title: 'Full Stack Dev', desc: 'MERN Stack Specialist' },
   { icon: '🌱', title: 'Always Learning', desc: 'Building, breaking & growing' },
   { icon: '🎯', title: 'Career Goal', desc: 'Internship · Full Stack Role' },
